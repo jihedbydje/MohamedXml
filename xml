@@ -1,0 +1,32 @@
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/">
+<env:Header/>
+<env:Body Id="Body">
+<siiR:RespuestaLRFacturasEmitidas xmlns:siiR="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/RespuestaSuministro.xsd" xmlns:sii="https://www2.agenciatributaria.gob.es/static_files/common/internet/dep/aplicaciones/es/aeat/ssii/fact/ws/SuministroInformacion.xsd">
+<siiR:CSV>E37NXANZFDB8H2QM</siiR:CSV>
+<siiR:DatosPresentacion>
+<sii:NIFPresentador>N0110312F</sii:NIFPresentador>
+<sii:TimestampPresentacion>07-02-2026 10:53:15</sii:TimestampPresentacion>
+</siiR:DatosPresentacion>
+<siiR:Cabecera>
+<sii:IDVersionSii>1.1</sii:IDVersionSii>
+<sii:Titular>
+<sii:NombreRazon>PORTIER EATS SPAIN, S.L.</sii:NombreRazon>
+<sii:NIFRepresentante>N0110312F</sii:NIFRepresentante>
+<sii:NIF>B88515200</sii:NIF>
+</sii:Titular>
+<sii:TipoComunicacion>A0</sii:TipoComunicacion>
+</siiR:Cabecera>
+<siiR:EstadoEnvio>Correcto</siiR:EstadoEnvio>
+<siiR:RespuestaLinea>
+<siiR:IDFactura>
+<sii:IDEmisorFactura>
+<sii:NIF>B88515200</sii:NIF>
+</sii:IDEmisorFactura>
+<sii:NumSerieFacturaEmisor>B88515200-2026-F1-162575</sii:NumSerieFacturaEmisor>
+<sii:FechaExpedicionFacturaEmisor>05-02-2026</sii:FechaExpedicionFacturaEmisor>
+</siiR:IDFactura>
+<siiR:EstadoRegistro>Correcto</siiR:EstadoRegistro>
+</siiR:RespuestaLinea>
+</siiR:RespuestaLRFacturasEmitidas>
+</env:Body>
+</env:Envelope>
